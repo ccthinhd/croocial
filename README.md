@@ -5,7 +5,7 @@
 # croocial
 
 **Curated official software hub for new Windows 10 & 11 PCs.**  
-**Cẩm nang phần mềm chính hãng dành cho máy tính Windows 10 & 11 mới.**
+**Tổng hợp phần mềm cần thiết dành cho máy tính Windows 10 & 11 mới.**
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?style=flat-square&logo=windows)
 ![Framework](https://img.shields.io/badge/Framework-.NET%20Framework%204.x%20WPF-512BD4?style=flat-square)
